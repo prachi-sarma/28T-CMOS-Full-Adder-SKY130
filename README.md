@@ -29,9 +29,13 @@ The design focuses on:
   - Sum circuit
   - Carry circuit
   - inverters
+    
 ![inverter](Images/inv.png)
-![Carry](Images/carry.png)
+
+![Carry](Images/cout.png)
+
 ![Sum](Images/sum.png)
+
 ---
 
 ## 🧪 Simulation Setup
@@ -42,7 +46,9 @@ The design focuses on:
 - Input Stimuli:
 - A, B, Cin driven using pulse sources
 - All input combinations covered
+
 ![Testbench](Images/testbench.png)
+
 ![Output](Images/plot1.png)
 ---
 
@@ -60,7 +66,9 @@ Propagation delay measured using:
 Average power calculated using:
 ***P = VDD × (∫ I dt) / T***
 Measured using ngspice integration of supply current.
+
 ![Power](Images/power.png)
+
 ---
 
 ## 📊 Results
